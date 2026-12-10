@@ -45,6 +45,7 @@ https://github.com/pdone/lx-music-source
 https://github.com/guoyue2010/lxmusic-/releases
 ZYFUN: 
 https://github.com/Hiram-Wong/zyfun/releases
+https://github.com/jianghwjx/ZYFUN-source
 全网 Android TV电视盒子应用 ✅ TVBox/影视仓等影音壳接口配置源
 https://github.com/youhunwl/TVAPP
 ==========游戏=============
